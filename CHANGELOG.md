@@ -7,5 +7,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+- chore: point tools.env at the new coding templates folder
 - chore: update Go to 1.26.6 and update dependencies, fixing GO-2026-5970 and GO-2025-3372
 - refactor: remove stale go.mod replace directive, migrate tools.go to tools.env, add LICENSE per code review
